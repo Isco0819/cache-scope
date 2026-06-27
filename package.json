@@ -1,0 +1,22 @@
+{
+  "name": "cache-scope",
+  "version": "0.1.0",
+  "description": "Anthropic prompt cache leak detector for JS/TS/Python codebases",
+  "type": "module",
+  "bin": {
+    "cache-scope": "./src/cli.js"
+  },
+  "scripts": {
+    "demo": "node src/cli.js fixtures/",
+    "mcp": "node src/mcp-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "ts-morph": "^23.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
